@@ -1,5 +1,24 @@
 [
   {
+    "id": "technical-writing-api-docs-hub-github-22",
+    "title": "Rust Language GitHub Discussions",
+    "platform": "GitHub",
+    "category": "Systems Programming",
+    "memberCount": "100,000+ contributors",
+    "description": "Official GitHub Discussions board for the Rust programming language compiler, RFCs, and tools.",
+    "joinUrl": "https://users.rust-lang.org",
+    "tags": [
+      "rust",
+      "github",
+      "systems",
+      "rfc"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-26"
+  },
+  {
     "id": "technical-writing-api-docs-hub-discord-21",
     "title": "Tailwind CSS Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-22"
   },
   {
@@ -1100,24 +1119,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "technical-writing-api-docs-hub-github-22",
-    "title": "Rust Language GitHub Discussions",
-    "platform": "GitHub",
-    "category": "Systems Programming",
-    "memberCount": "100,000+ contributors",
-    "description": "Official GitHub Discussions board for the Rust programming language compiler, RFCs, and tools.",
-    "joinUrl": "https://users.rust-lang.org",
-    "tags": [
-      "rust",
-      "github",
-      "systems",
-      "rfc"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "technical-writing-api-docs-hub-github-23",
